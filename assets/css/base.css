@@ -888,37 +888,6 @@ h1.entry-title {
     width: 100%;
   }
 }
-@media (min-width: 1025px) {
-  #elementor-device-mode:after {
-    content: "desktop";
-  }
-}
-@media (min-width: -1) {
-  #elementor-device-mode:after {
-    content: "widescreen";
-  }
-}
-@media (max-width: -1) {
-  #elementor-device-mode:after {
-    content: "laptop";
-    content: "tablet_extra";
-  }
-}
-@media (max-width: 1024px) {
-  #elementor-device-mode:after {
-    content: "tablet";
-  }
-}
-@media (max-width: -1) {
-  #elementor-device-mode:after {
-    content: "mobile_extra";
-  }
-}
-@media (max-width: 767px) {
-  #elementor-device-mode:after {
-    content: "mobile";
-  }
-}
 @media (prefers-reduced-motion: no-preference) {
   html {
     scroll-behavior: smooth;
