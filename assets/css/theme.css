@@ -4439,7 +4439,7 @@ figure.wp-caption {
   margin-right: 5px;
 }
 .loading {
-  background: url(../../wp-content/themes/virtue_premium/assets/img/loader.gif) no-repeat center center;
+  background: url(../../assets/images/theme/loader.gif) no-repeat center center;
 }
 .kt-full-slider-container {
   margin-top: -15px;
@@ -4674,18 +4674,18 @@ figure.wp-caption {
   border-radius: 0;
   -webkit-box-shadow: none;
   box-shadow: none;
-  background: #fff url(../../wp-content/themes/virtue_premium/assets/css/select2.png) no-repeat 100% -22px;
+  background: #fff url(../../assets/images/theme/select2.png) no-repeat 100% -22px;
   background:
-    url(../../wp-content/themes/virtue_premium/assets/css/select2.png) no-repeat 100% -22px,
+    url(../../assets/images/theme/select2.png) no-repeat 100% -22px,
     -webkit-gradient(linear, left bottom, left top, color-stop(0.85, #fff), color-stop(0.99, #eee));
   background:
-    url(../../wp-content/themes/virtue_premium/assets/css/select2.png) no-repeat 100% -22px,
+    url(../../assets/images/theme/select2.png) no-repeat 100% -22px,
     -webkit-linear-gradient(center bottom, #fff 85%, #eee 99%);
   background:
-    url(../../wp-content/themes/virtue_premium/assets/css/select2.png) no-repeat 100% -22px,
+    url(../../assets/images/theme/select2.png) no-repeat 100% -22px,
     -moz-linear-gradient(center bottom, #fff 85%, #eee 99%);
   background:
-    url(../../wp-content/themes/virtue_premium/assets/css/select2.png) no-repeat 100% -22px,
+    url(../../assets/images/theme/select2.png) no-repeat 100% -22px,
     linear-gradient(to bottom, #fff 85%, #eee 99%) 0 0;
 }
 .select2-results {

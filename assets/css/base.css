@@ -3,11 +3,9 @@
 img:is([sizes="auto" i], [sizes^="auto," i]) {
   contain-intrinsic-size: 3000px 1500px;
 }
-/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
 /* classic-theme-styles-inline-css */
 
 /*! This file is auto-generated */
-/*# sourceURL=/wp-includes/css/classic-themes.min.css */
 
 /* global-styles-inline-css */
 
@@ -79,7 +77,6 @@ body {
 .has-midnight-gradient-background {
   background: var(--wp--preset--gradient--midnight) !important;
 }
-/*# sourceURL=global-styles-inline-css */
 
 /* ui-font-css */
 @font-face {
@@ -332,7 +329,6 @@ html {
   --wpa-sub-list-size: 1.1em;
   --wpa-sub-sub-list-size: 1em;
 }
-/*# sourceURL=ui-fontsize.css-inline-css */
 
 /* wpa-style-css */
 .wpa-ld button span.screen-reader,
@@ -581,7 +577,6 @@ label.wpa-screen-reader-text {
   display: block;
 }
 /* wpa-style-inline-css */
-/*# sourceURL=wpa-style-inline-css */
 
 /* elementor-frontend-css */
 /*! elementor - v3.27.0 - 03-02-2025 */

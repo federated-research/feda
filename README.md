@@ -18,18 +18,18 @@ the JSON-LD structured data, which all use `https://federated-research.github.io
    few visible link labels).
 3. Point DNS at GitHub Pages and set the custom domain under Settings → Pages.
 
-## Styles and scripts
+## Layout
 
 - `assets/css/base.css` – accessibility toolbar, WordPress globals, layout core and site colours/typography.
 - `assets/css/theme.css` – widget styles, the Virtue theme (incl. print styles), icon font and theme customisations.
 - Each page keeps a small inline `<style id="page-css">` with its own layout rules, loaded between the two files so the
   original cascade order is preserved.
 - `assets/js/site.js` – entrance animations, toggles/accordions and image carousels (replaces Elementor's JavaScript).
-- `assets/vendor/swiper/` – Swiper 8 (MIT), used by the carousels.
-- `assets/fonts/` – icon fonts.
+- `assets/js/theme/` – the Virtue theme's scripts (mobile menu, sticky header, galleries, lightbox).
+- `assets/vendor/` – third-party scripts: jQuery (+ Migrate, still needed by the theme), Masonry, imagesLoaded, hoverIntent,
+  Swiper 8, and the WP Accessibility toolbar (statistics tracking disabled; it has no server to report to).
+- `assets/images/` – all content images (formerly `wp-content/uploads/`); `assets/images/theme/` – theme UI images.
+- `assets/fonts/` – icon fonts. Text fonts (Roboto, Lato) come from Google Fonts, limited to the weights the site uses.
 
 Class names such as `elementor-*` are kept from the original markup; they are now just styling hooks.
-
-Still WordPress-era: the Virtue theme and accessibility-plugin JavaScript under `wp-content/` and `wp-includes/`
-(jQuery, mobile menu, sticky header, lightbox, accessibility toolbar) and the images in `wp-content/uploads/`.
 WordPress search, comments, REST API and admin endpoints do not exist on this static site.
