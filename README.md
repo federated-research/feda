@@ -1,33 +1,35 @@
-# feda
+# Federated Analytics website
 
-Static copy of the Federated Analytics WordPress site (formerly federated-analytics.ac.uk / co-connect.ac.uk),
-published with GitHub Pages at https://federated-research.github.io/feda/ from the root of the `main` branch.
+Static site (originally exported from the Federated Analytics WordPress site, formerly federated-analytics.ac.uk /
+co-connect.ac.uk), published with GitHub Pages from the root of the `main` branch at https://federated-research.github.io/.
 
-## Updating from a new WordPress export
+## Paths
 
-1. Copy the export's contents into the repository root (keep `.nojekyll`, `README.md`, `tools/`).
-2. Rewrite the old absolute URLs so they work under `/feda/`:
+All internal links and assets use page-relative paths (e.g. `../assets/css/base.css`), so the site works unchanged
+at a domain root, under a sub-path, or on a custom domain.
 
-   ```sh
-   python3 tools/rewrite_urls.py .
-   ```
+The only absolute URLs are the ones that must be absolute: `<link rel="canonical">`, OpenGraph/Twitter `<meta>` tags and
+the JSON-LD structured data, which all use `https://federated-research.github.io/`.
 
-3. Commit and push to `main`; Pages redeploys automatically.
+### Moving to a custom domain
 
-If the site moves to its own domain, change `BASE`/`ABS` in `tools/rewrite_urls.py` (e.g. to `""` and the new domain) and add a `CNAME` file.
+1. Add a `CNAME` file containing the domain (e.g. `fed-a.org`).
+2. Replace `https://federated-research.github.io` with the new origin in every HTML file (canonical/OG/JSON-LD URLs and a
+   few visible link labels).
+3. Point DNS at GitHub Pages and set the custom domain under Settings → Pages.
 
-## Styles
+## Styles and scripts
 
-All site-wide CSS lives in two hand-editable files (pruned of unused WordPress/Elementor/Virtue rules):
+- `assets/css/base.css` – accessibility toolbar, WordPress globals, layout core and site colours/typography.
+- `assets/css/theme.css` – widget styles, the Virtue theme (incl. print styles), icon font and theme customisations.
+- Each page keeps a small inline `<style id="page-css">` with its own layout rules, loaded between the two files so the
+  original cascade order is preserved.
+- `assets/js/site.js` – entrance animations, toggles/accordions and image carousels (replaces Elementor's JavaScript).
+- `assets/vendor/swiper/` – Swiper 8 (MIT), used by the carousels.
+- `assets/fonts/` – icon fonts.
 
-- `assets/css/base.css` – accessibility toolbar, WordPress globals, Elementor core and the Elementor kit (site colours/typography).
-- `assets/css/theme.css` – Elementor widget styles, the Virtue theme (incl. print styles), icon font and theme customisations.
+Class names such as `elementor-*` are kept from the original markup; they are now just styling hooks.
 
-Each Elementor-built page keeps a small inline `<style id="elementor-page-css">` with its own layout rules, loaded between the two files
-so the original cascade order is preserved. Icon fonts are in `assets/fonts/`.
-
-A few files under `wp-content/plugins/elementor/` are still loaded on demand by Elementor's JavaScript (lightbox, dialog, swiper) and must stay.
-
-Note: the export omitted some Elementor CSS/JS; those files were copied from the live site.
-Re-importing a fresh WordPress export would bring back the old stylesheets and undo this clean-up.
-The WordPress search, comments, REST API and admin endpoints do not work on a static host.
+Still WordPress-era: the Virtue theme and accessibility-plugin JavaScript under `wp-content/` and `wp-includes/`
+(jQuery, mobile menu, sticky header, lightbox, accessibility toolbar) and the images in `wp-content/uploads/`.
+WordPress search, comments, REST API and admin endpoints do not exist on this static site.
